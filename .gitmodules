@@ -1,0 +1,6 @@
+[submodule "libomt"]
+	path = libomt
+	url = https://github.com/openmediatransport/libomt
+[submodule "libomtnet"]
+	path = libomtnet
+	url = https://github.com/openmediatransport/libomtnet
