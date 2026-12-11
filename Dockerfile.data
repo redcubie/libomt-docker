@@ -1,0 +1,6 @@
+ARG TAG=latest
+
+FROM libomt-build:${TAG} AS build
+
+FROM scratch
+COPY --from=build /out /out
